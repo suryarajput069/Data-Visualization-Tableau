@@ -41,12 +41,13 @@ To design an interactive Tableau dashboard that helps stakeholders analyze:
    ```bash
    git clone https://github.com/suryarajput069/Data-Visualization-Tableau.git
    ```
-2. Open the `.twbx` file in Tableau Desktop, or
-3. View the published dashboard on Tableau Public (link below, if available).
+2. Open the `.twbx` file in Tableau Desktop.
 
-## 🔗 Tableau Public Link
+   <img width="1917" height="987" alt="image" src="https://github.com/user-attachments/assets/d0965dec-ef7f-4772-8f2e-798d906194c9" />
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/1ea3c69d-1791-4c61-86de-9490d052bb06" />
 
-_Add your published dashboard link here._
+
+
 
 ## 👤 Author
 
