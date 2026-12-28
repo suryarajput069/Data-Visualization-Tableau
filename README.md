@@ -6,6 +6,11 @@ This repository contains a Tableau dashboard project built on the **Google Play 
 
 The goal of this project is to explore and visualize Play Store app data using Tableau to uncover key insights around app categories, ratings, installs, and overall market trends. The dashboard translates the earlier Exploratory Data Analysis (EDA) findings into an interactive, business-friendly visual tool.
 
+## Live demo
+
+- [Streamlit app](https://data-visualization-tableau-tmuko4dcvxlld7q2dg7nut.streamlit.app/)
+- [Tableau Public](https://public.tableau.com/views/Project4_1_17984429560650/1_APPCategory)
+
 ## 🎯 Objective
 
 To design an interactive Tableau dashboard that helps stakeholders analyze:
