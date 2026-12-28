@@ -9,7 +9,7 @@ The goal of this project is to explore and visualize Play Store app data using T
 ## Live demo
 
 - [Streamlit app](https://data-visualization-tableau-tmuko4dcvxlld7q2dg7nut.streamlit.app/)
-- [Tableau Public](https://public.tableau.com/views/Project4_1_17984429560650/1_APPCategory)
+- [Tableau Public](https://public.tableau.com/views/playstorevisualizationtools/Project)
 
 ## 🎯 Objective
 
